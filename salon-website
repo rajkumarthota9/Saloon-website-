@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Salon</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; }
+    header { background:#111; color:#fff; padding:20px; text-align:center; }
+    nav { display:flex; justify-content:center; background:#333; flex-wrap:wrap; }
+    nav a { color:#fff; padding:14px 20px; text-decoration:none; }
+    nav a:hover { background:#000; }
+    .hero { background:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center/cover; color:#fff; padding:80px 20px; text-align:center; }
+    .btn { display:inline-block; padding:10px 20px; background:#ff9800; color:#fff; text-decoration:none; border-radius:5px; }
+    .container { padding:20px; max-width:1000px; margin:auto; }
+    .services, .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+    .card { border:1px solid #ddd; border-radius:10px; padding:20px; text-align:center; }
+    .price-table { width:100%; border-collapse:collapse; }
+    .price-table th, .price-table td { border:1px solid #ddd; padding:10px; text-align:left; }
+    .gallery img { width:100%; border-radius:10px; }
+    footer { background:#111; color:#fff; text-align:center; padding:15px; }
+    input, textarea { width:100%; padding:10px; margin:5px 0; }
+  </style>
+</head>
+<body><header>
+  <h1>Royal Salon</h1>
+  <p>Style | Grooming | Beauty</p>
+</header><nav>
+  <a href="#">Home</a>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav><section class="hero">
+  <h2>Look Good. Feel Confident.</h2>
+  <p>Professional salon services</p>
+  <a href="#contact" class="btn">Book Now</a>
+</section><div class="container" id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card"><h3>Hair Cut</h3><p>₹150</p></div>
+    <div class="card"><h3>Beard Trim</h3><p>₹100</p></div>
+    <div class="card"><h3>Facial</h3><p>₹500</p></div>
+  </div>
+</div><div class="container" id="pricing">
+  <h2>Price List</h2>
+  <table class="price-table">
+    <tr><th>Service</th><th>Price</th></tr>
+    <tr><td>Hair Cut</td><td>₹150</td></tr>
+    <tr><td>Beard</td><td>₹100</td></tr>
+    <tr><td>Facial</td><td>₹500</td></tr>
+  </table>
+</div><div class="container" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f">
+    <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670">
+  </div>
+</div><div class="container" id="contact">
+  <h2>Contact & Booking</h2>
+  <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+  <p><strong>Address:</strong> Your Address</p>  <h3>Book Appointment</h3>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Service Required"></textarea>
+    <button class="btn">Submit</button>
+  </form>  <h3>Location</h3>
+  <iframe src="https://maps.google.com/maps?q=hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="200"></iframe><br><br> <a href="https://wa.me/91XXXXXXXXXX" class="btn">WhatsApp Booking</a>
+
+</div><footer>
+  <p>© 2026 Royal Salon</p>
+</footer></body>
+</html>
